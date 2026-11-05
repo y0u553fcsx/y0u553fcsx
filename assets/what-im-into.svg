@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Youssef's current interests: cybersecurity, AI and machine learning, deep learning, and vibe coding.">
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0 H0 V32" fill="none" stroke="#1D2135" stroke-opacity=".08" stroke-width="1.5"/></pattern>
+  <filter id="drop" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="5" dy="7" stdDeviation="0" flood-color="#1D2135" flood-opacity=".94"/></filter>
+</defs>
+<rect x="2" y="2" width="1276" height="436" rx="19" fill="#FFF7E9" stroke="#1D2135" stroke-width="3"/>
+<rect x="3" y="3" width="1274" height="434" rx="18" fill="url(#grid)"/>
+<!-- sticker 1 -->
+<g transform="rotate(-2 326 116)" filter="url(#drop)">
+  <rect x="43" y="37" width="559" height="171" rx="17" fill="#DFFF5E" stroke="#1D2135" stroke-width="3"/>
+  <text x="72" y="80" font-family="monospace" font-weight="bold" font-size="19" fill="#343744">01 // THE DEGREE</text>
+  <text x="70" y="130" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="40" letter-spacing="-1" fill="#1D2135">cybersecurity</text>
+  <text x="72" y="169" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="23" fill="#1D2135">learning to think like a defender</text>
+  <path d="M526 78 l33 12 v30 q-4 27 -33 41 q-29 -13 -33 -41 v-30z" stroke="#1D2135" stroke-width="4" fill="none"/>
+  <path d="M514 119 l10 10 18 -23" stroke="#1D2135" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<!-- sticker 2 -->
+<g transform="rotate(2 944 117)" filter="url(#drop)">
+  <rect x="634" y="35" width="599" height="171" rx="17" fill="#FFB5D0" stroke="#1D2135" stroke-width="3"/>
+  <text x="662" y="78" font-family="monospace" font-weight="bold" font-size="19" fill="#343744">02 // THE RABBIT HOLE</text>
+  <text x="659" y="129" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="37" letter-spacing="-1" fill="#1D2135">AI + machine learning</text>
+  <text x="661" y="169" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="23" fill="#1D2135">making sense of intelligent systems</text>
+  <circle cx="1172" cy="92" r="14" fill="#FFF7E9" stroke="#1D2135" stroke-width="3"/>
+  <circle cx="1132" cy="137" r="13" fill="#FFF7E9" stroke="#1D2135" stroke-width="3"/>
+  <circle cx="1191" cy="151" r="10" fill="#3955FF" stroke="#1D2135" stroke-width="3"/>
+  <path d="M1161 103 l-20 25 m35 -22 9 35 m-41 -2 37 9" stroke="#1D2135" stroke-width="3"/>
+</g>
+<!-- sticker 3 -->
+<g transform="rotate(1.5 337 306)" filter="url(#drop)">
+  <rect x="51" y="234" width="553" height="169" rx="17" fill="#3955FF" stroke="#1D2135" stroke-width="3"/>
+  <text x="79" y="274" font-family="monospace" font-weight="bold" font-size="18" fill="#DFFF5E">03 // GOING DEEPER</text>
+  <text x="78" y="323" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="41" letter-spacing="-1" fill="#FFFFFF">deep learning</text>
+  <text x="80" y="363" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#EAF0FF">neural networks &amp; what they can do</text>
+  <path d="M515 289 q-14 -19 -28 0 q-8 17 12 29 q-13 19 8 29 q17 6 23 -12 q13 12 24 -1 q12 -18 -6 -31 q9 -14 -8 -22 q-16 -8 -25 8z" fill="none" stroke="#DFFF5E" stroke-width="5"/>
+  <path d="M519 289 v48 m-20 -19 21 1 m10 -28 -11 16" fill="none" stroke="#DFFF5E" stroke-width="3"/>
+</g>
+<!-- sticker 4 -->
+<g transform="rotate(-1.7 933 307)" filter="url(#drop)">
+  <rect x="634" y="233" width="594" height="169" rx="17" fill="#FF8760" stroke="#1D2135" stroke-width="3"/>
+  <text x="662" y="275" font-family="monospace" font-weight="bold" font-size="18" fill="#343744">04 // JUST BECAUSE I CAN</text>
+  <text x="660" y="322" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="41" letter-spacing="-1" fill="#1D2135">vibe coding</text>
+  <text x="661" y="362" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#1D2135">idea → prototype → “wait, that worked?”</text>
+  <path d="M1156 283 l-19 20 19 20 m23 -40 19 20 -19 20" fill="none" stroke="#1D2135" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
