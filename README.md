@@ -51,6 +51,15 @@ A small, fast video player for Windows, written in Rust.
 
 [Download](https://github.com/y0u553fcsx/Voidreel#install) · [Source code](https://github.com/y0u553fcsx/Voidreel) · [Documentation](https://github.com/y0u553fcsx/Voidreel#readme)
 
+## Other projects
+
+| Project | Description |
+| :--- | :--- |
+| [**PatientCare+**](https://github.com/y0u553fcsx/PatientCarePlus) | A Java Swing app for managing patient records, treatments and insurance claims. |
+| [**OnlineBankingSystem**](https://github.com/y0u553fcsx/OnlineBankingSystem) | A banking simulator with separate dashboards for clients and administrators. |
+| [**Faculty Timetable Scheduling**](https://github.com/y0u553fcsx/Faculty-Timetable-Scheduling-using-GA-and-MA) | Uses genetic and memetic algorithms to schedule classes without clashes. |
+| [**The Mistaken Hero**](https://github.com/y0u553fcsx/The-Mistaken-Hero-Game-) | A 2D pixel art platformer built in Unity and inspired by the Egyptian comedy *El Ragel El Einab*. |
+
 ## Areas of interest
 
 | Area | Focus |
