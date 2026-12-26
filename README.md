@@ -1,43 +1,39 @@
-<!-- Youssef's GitHub corner. A little messy, a lot curious. -->
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Youssef, cybersecurity student and developer">
+</picture>
+</p>
 
-<div align="center">
-  <img src="./assets/hello.svg" width="100%" alt="Hey, I'm Youssef! Cybersecurity student at BUE. A curious builder with lots of ideas." />
-</div>
+I study cybersecurity at the **British University in Egypt** and build software alongside my degree. I'm also exploring AI and machine learning while I decide where to specialize.
 
-<br />
+## Featured project
 
-### a little about me 👋
+### [voidframe](https://github.com/y0u553fcsx/Voidframe)
 
-I'm **Youssef**, a **cybersecurity student at the British University in Egypt**.
+A small, fast photo viewer for Windows 10 and 11, written in Rust.
 
-I like tech, but I don't like sticking to just one corner of it. I can get interested in **AI**, fall into a **machine learning** rabbit hole, start reading about **deep learning**, then end up **vibe coding** an idea just to see if it works.
+<p>
+<a href="https://github.com/y0u553fcsx/Voidframe">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/voidframe-dark.png">
+    <img src="assets/voidframe-light.png" width="100%" alt="voidframe showing a landscape picture, with a filmstrip of other pictures below it">
+  </picture>
+</a>
+</p>
 
-Still exploring. Still figuring out what I want to specialize in. Definitely having fun with it.
+- **View and edit.** Page through folders, zoom, crop, rotate and adjust color. Rotating a JPEG loses no quality.
+- **Organize.** Search, sort and mark favorites across a photo library.
+- **Private.** It collects nothing and only goes online when you ask it to check for updates.
+- **Adaptable.** 47 color themes, each in light and dark, and an interface in ten languages.
 
-### the tabs I keep open ↗
+[Download](https://github.com/y0u553fcsx/Voidframe/releases/latest) · [Source code](https://github.com/y0u553fcsx/Voidframe) · [Documentation](https://github.com/y0u553fcsx/Voidframe#readme)
 
-<img src="./assets/what-im-into.svg" width="100%" alt="My current interests: cybersecurity, AI and machine learning, deep learning, and vibe coding." />
+## Areas of interest
 
-### how my brain works ⚡
-
-```text
-something looks interesting
-        ↓
-"what if I tried that?"
-        ↓
-build it → break it → learn something → try again
-```
-
-I'm not here to pretend I know it all. This is my place to **experiment, learn out loud, and build things I actually care about**. Some ideas might turn into proper projects. Others might just teach me something useful. Both count.
-
-### what's next?
-
-A lot, hopefully. I want to keep exploring different fields, get genuinely good at the things that excite me, and eventually make something I'm proud to put my name on.
-
----
-
-<div align="center">
-  <b>if you're curious too, we're probably going to get along :)</b>
-  <br />
-  <sub>thanks for stopping by • youssef</sub>
-</div>
+| Area | Focus |
+| :--- | :--- |
+| **Cybersecurity** | My degree: learning to think like a defender |
+| **AI and machine learning** | Understanding how intelligent systems work |
+| **Deep learning** | Neural networks and what they can do |
+| **AI-assisted development** | Turning ideas into working prototypes quickly |
